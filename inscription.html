@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="stylee.css">
+  <title>Formulaire d'inscription</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Icons+Outlined:opsz,wght@24..48,400;Material+Icons+Rounded:opsz,wght@24..48,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Material+Icons|Material+Icons+Outlined|Material+Icons+Two+Tone|Material+Icons+Round|Material+Icons+Sharp">
+  <style>
+    .input-field {
+      position: relative;
+      margin-bottom: 20px;
+    }
+    .input-field input,
+    .input-field select {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      background: none;
+    }
+    .input-field label {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      color: #fafafa;
+      pointer-events: none;
+      transition: 0.2s ease all;
+      padding: 0 4px;
+    }
+    .input-field input:focus + label,
+    .input-field input:not(:placeholder-shown) + label,
+    .input-field select:focus + label,
+    .input-field select:not([value=""]) + label {
+      top: -8px;
+      left: 8px;
+      font-size: 12px;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <form action="process.php" method="post">
+      <h2>Formulaire d'inscription</h2>
+
+      <div class="input-field">
+        <input type="text" id="nom" name="nom" placeholder=" " required>
+        <label for="nom">Nom</label>
+      </div>
+
+      <div class="input-field">
+        <input type="text" id="prenom" name="prenom" placeholder=" " required>
+        <label for="prenom">Prénom</label>
+      </div>
+        
+      <div class="input-field">
+        <input type="number" id="bac" name="bac" placeholder=" " required>
+        <label for="bac">Moyenne du BAC</label>
+      </div>
+
+      <div class="input-field">
+        <input type="text" id="code_bac" name="code_bac" placeholder=" " required>
+        <label for="code_bac">Code du BAC</label>
+      </div>
+
+      <div class="input-field">
+        <input type="email" id="email" name="email" placeholder=" " required>
+        <label for="email">Email</label>
+      </div>
+
+      <div class="input-field">
+        <select id="region" name="region" required>
+          <option value="" disabled selected></option>
+          <option value="bordj_bou_arreridj">Bordj Bou Arréridj</option>
+          <option value="setif">Sétif</option>
+          <option value="msila">M'sila</option>
+        </select>
+        <label for="region">Région</label>
+      </div>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+</body>
+</html>
